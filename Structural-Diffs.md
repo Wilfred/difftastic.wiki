@@ -1,4 +1,4 @@
-## Tree Diffs
+### Tree Diffs
 
 Most tree diff implementations focus on XML, and there's a great
 overview of techniques [in this blog
@@ -6,17 +6,6 @@ post](http://useless-factor.blogspot.com/2008/01/matching-diffing-and-merging-xm
 
 Jane Street's [patdiff](https://github.com/janestreet/patdiff)
 implements a tree diff, using [an A* algorithm](https://thume.ca/2017/06/17/tree-diffing/).
-
-### prettydiff
-
-[prettydiff](https://github.com/romankoblov/prettydiff) does really
-well out of the box with the sample files here. It implements LCS on words.
-
-### wu-diff
-
-[wu-diff](https://crates.io/crates/wu-diff) doesn't have much
-documentation, but it gives the same results as other LCS
-implementations in Rust.
 
 ### JSON diff
 
