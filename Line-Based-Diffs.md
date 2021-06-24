@@ -1,3 +1,4 @@
+Most diff tools today use LCS algorithms. They typically apply to lines, but in some cases they're word-based.
 
 ### Myers' diff algorithm
 
@@ -88,3 +89,22 @@ $ git diff --histogram --no-index sample_files/css_before.css sample_files/css_a
 ```
 $ diff -y --color=always sample_files/css_before.css sample_files/css_after.css
 ```
+
+### prettydiff
+
+[prettydiff](https://github.com/romankoblov/prettydiff) does really
+well out of the box with the sample files here. It implements LCS on words.
+
+### wu-diff
+
+[wu-diff](https://crates.io/crates/wu-diff) doesn't have much
+documentation, but it gives the same results as other LCS
+implementations in Rust.
+
+### delta
+
+[delta](https://github.com/dandavison/delta) performs line based diffs, then uses levenshtein distance to highlight parts within the line. It also offers syntax highlighting.
+
+### diff-so-fancy
+
+[diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) consumes normal `diff` output, so it's line based. It also performs word highlighting within lines, and generally has a prettier set of defaults.
