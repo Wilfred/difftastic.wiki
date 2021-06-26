@@ -25,4 +25,4 @@ things like diffing JSON against YAML.
 [diff-sexp](https://web.archive.org/web/20160320134909/https://foldr.org/~michaelw/log/programming/lisp/diff-sexp)
 explore s-expression oriented diffs.
 
-[Autochrome](https://fazzone.github.io/autochrome.html) is a structural diff for Clojure, using Dijkstra pathfinding. 
+[Autochrome](https://fazzone.github.io/autochrome.html) is a structural diff for Clojure, using Dijkstra pathfinding. It does not track moves.
