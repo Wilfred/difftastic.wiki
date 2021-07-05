@@ -8,7 +8,8 @@ A Jane Street intern built a tree differ using [an A* algorithm](https://thume.c
 This compares two s-expressions and builds a minimal new one with the new section marked with `:date-switch`.
 
 (Jane Street also has [patdiff](https://github.com/janestreet/patdiff), but that
-seems to be a line-oriented diff with some whitespace/integer display polish).
+seems to be a line-oriented diff with some whitespace/integer display polish. It doesn't understand that
+e.g. whitespace in `"foo "` is meaningful).
 
 ### JSON diff
 
