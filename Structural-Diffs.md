@@ -4,8 +4,11 @@ Most tree diff implementations focus on XML, and there's a great
 overview of techniques [in this blog
 post](http://useless-factor.blogspot.com/2008/01/matching-diffing-and-merging-xml.html).
 
-Jane Street's [patdiff](https://github.com/janestreet/patdiff)
-implements a tree diff, using [an A* algorithm](https://thume.ca/2017/06/17/tree-diffing/).
+A Jane Street intern built a tree differ using [an A* algorithm](https://thume.ca/2017/06/17/tree-diffing/).
+This compares two s-expressions and builds a minimal new one with the new section marked with `:date-switch`.
+
+(Jane Street also has [patdiff](https://github.com/janestreet/patdiff), but that
+seems to be a line-oriented diff with some whitespace/integer display polish).
 
 ### JSON diff
 
