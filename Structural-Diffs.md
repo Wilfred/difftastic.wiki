@@ -30,3 +30,8 @@ things like diffing JSON against YAML.
 explore s-expression oriented diffs.
 
 [Autochrome](https://fazzone.github.io/autochrome.html) is a structural diff for Clojure, using Dijkstra pathfinding. It does not track moves.
+
+### psydiff/ydiff
+
+[psydiff](https://github.com/yinwang0/psydiff) and [ydiff](https://github.com/yinwang0/ydiff) apply structural diffing to Python and Lisp
+respectively, and output an HTML page of the result. They consider ASTs excluding comments.
