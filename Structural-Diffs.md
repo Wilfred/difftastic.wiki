@@ -35,3 +35,7 @@ explore s-expression oriented diffs.
 
 [psydiff](https://github.com/yinwang0/psydiff) and [ydiff](https://github.com/yinwang0/ydiff) apply structural diffing to Python and Lisp
 respectively, and output an HTML page of the result. They consider ASTs excluding comments.
+
+### Type Safe Generic Differencing
+
+https://victorcmiraldo.github.io/data/MiraldoPhD.pdf (handles merging as well as diffing).
