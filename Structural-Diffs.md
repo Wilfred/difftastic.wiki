@@ -38,4 +38,4 @@ respectively, and output an HTML page of the result. They consider ASTs excludin
 
 ### Type Safe Generic Differencing
 
-https://victorcmiraldo.github.io/data/MiraldoPhD.pdf (handles merging as well as diffing).
+https://victorcmiraldo.github.io/data/MiraldoPhD.pdf (handles merging as well as diffing). Source referenced in the paper is https://github.com/VictorCMiraldo/hdiff/tree/v0.0.5 .
