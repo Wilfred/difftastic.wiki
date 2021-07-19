@@ -36,9 +36,19 @@ explore s-expression oriented diffs.
 [psydiff](https://github.com/yinwang0/psydiff) and [ydiff](https://github.com/yinwang0/ydiff) apply structural diffing to Python and Lisp
 respectively, and output an HTML page of the result. They consider ASTs excluding comments.
 
+### diffsitter
+
+[diffsitter](https://github.com/afnanenayet/diffsitter) uses tree sitter for parsing, then runs longest-common-subsequence on the leaves of the tree.
+
 ### Type Safe Generic Differencing
 
 https://victorcmiraldo.github.io/data/MiraldoPhD.pdf (handles merging as well as diffing). Source referenced in the paper is https://github.com/VictorCMiraldo/hdiff/tree/v0.0.5 .
+
+Victor has also published [An Efficient Algorithm for Type-Safe Structural Diffing](https://victorcmiraldo.github.io/data/icfp2019.pdf) in ICFP 2019.
+
+### Concise, Type-Safe, and Efficient Structural Diffing
+
+PLDI 2021: https://dl.acm.org/doi/10.1145/3453483.3454052
 
 ### GumTree
 
