@@ -2,7 +2,7 @@
 
 Most tree diff implementations focus on XML, and there's a great
 overview of techniques [in this blog
-post](http://useless-factor.blogspot.com/2008/01/matching-diffing-and-merging-xml.html).
+post](http://useless-factor.blogspot.com/2008/01/matching-diffing-and-merging-xml.html). Daniel Ehrenberg also has an expanded 7-page PDF of his blog post, which I've mirrored [here](https://github.com/Wilfred/difftastic/files/7826933/14482474-XML-diff-survey.pdf) (the storage service says the PDF is under a "Attribution Non-Commercial (BY-NC)" license).
 
 A Jane Street intern built a tree differ using [an A* algorithm](https://thume.ca/2017/06/17/tree-diffing/).
 This compares two s-expressions and builds a minimal new one with the new section marked with `:date-switch`.
