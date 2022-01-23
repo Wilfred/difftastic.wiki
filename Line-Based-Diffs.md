@@ -125,3 +125,7 @@ implementations in Rust.
 ### diff-so-fancy
 
 [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy) consumes normal `diff` output, so it's line based. It also performs word highlighting within lines, and generally has a prettier set of defaults.
+
+### git-split-diffs
+
+[git-split-diffs](https://github.com/banga/git-split-diffs) emulates GitHub's diff formatting style in a terminal.
