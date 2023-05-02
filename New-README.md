@@ -8,4 +8,6 @@ Highlights changed words inside comments.
 
 Understands that line wrapping isn't meaningful.
 
-Smart about whitespace (only matters inside strings). 
+Smart about whitespace (only matters inside strings).
+
+Supports over 50 languages.
