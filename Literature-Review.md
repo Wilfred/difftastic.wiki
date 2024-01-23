@@ -15,3 +15,7 @@ https://nyuscholars.nyu.edu/en/publications/approximate-tree-pattern-matching
 ## Meaningful change detection in structured data (1997) Chawathe
 
 https://doi.org/10.1145/253260.253266
+
+## An improved algorithm for tree edit distance with applications for RNA secondary structure comparison (2014)
+
+https://doi.org/10.1007/s10878-012-9552-1
