@@ -2,7 +2,7 @@ Goal: Review papers that look at tree diffing for ordered trees.
 
 # Overviews
 
-## A survey on tree edit distance and related problems (Philip Bille) 2005
+## A survey on tree edit distance and related problems (2005) Philip Bille)
 
 https://doi.org/10.1016/j.tcs.2004.12.030
 
@@ -21,3 +21,7 @@ https://doi.org/10.1145/253260.253266
 https://doi.org/10.1007/s10878-012-9552-1
 
 Has some summaries of other techniques at the end of section 2.
+
+## Faster Algorithms for Bounded Tree Edit Distance (2021)
+
+https://arxiv.org/pdf/2105.02428.pdf
