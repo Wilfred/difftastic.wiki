@@ -19,3 +19,5 @@ https://doi.org/10.1145/253260.253266
 ## An improved algorithm for tree edit distance with applications for RNA secondary structure comparison (2014)
 
 https://doi.org/10.1007/s10878-012-9552-1
+
+Has some summaries of other techniques at the end of section 2.
