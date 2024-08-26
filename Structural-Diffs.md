@@ -1,3 +1,5 @@
+https://www.monperrus.net/martin/tree-differencing also has a good overview of tools available in this space.
+
 ### Tree Diffs
 
 Most tree diff implementations focus on XML, and there's a great
