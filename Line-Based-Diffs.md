@@ -18,7 +18,7 @@ Variations, Myers
 $ diff --color=always -u sample_files/css_before.css sample_files/css_after.css
 ```
 
-Note that GNU diff [originally used the Hunt-McIlroy
+Note that diff [originally used the Hunt-McIlroy
 algorithm](http://fabiensanglard.net/git_code_review/diff.php).
 
 ### Patience Diff
