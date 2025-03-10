@@ -1,25 +1,18 @@
-Most diff tools today use LCS algorithms. They typically apply to lines, but in some cases they're word-based.
+Most diff tools today use [LCS algorithms](https://github.com/Wilfred/difftastic/wiki/LCS-Algorithms). They typically apply to lines, but in some cases they're word-based.
 
-### Myers' diff algorithm
+### GNU diff
+
+This seems to be Myers algorithm. `git-diff` originally shelled out to diff directly,
+see [this source code review](https://fabiensanglard.net/git_code_review/diff.php).
 
 This is the default diff algorithm in GNU diff and git diff. It finds
 the longest common subsequence (LCS) and is used on a line-by-line basis.
-
-There's a
-[great introduction
-here](https://blog.jcoglan.com/2017/02/12/the-myers-diff-algorithm-part-1/)
-and the original paper is [An O(ND) Difference Algorithm and Its
-Variations, Myers
-1986](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.4.6927).
 
 ```
 # Modern diff supports colour, but see also
 # https://www.colordiff.org/
 $ diff --color=always -u sample_files/css_before.css sample_files/css_after.css
 ```
-
-Note that diff [originally used the Hunt-McIlroy
-algorithm](http://fabiensanglard.net/git_code_review/diff.php).
 
 ### Patience Diff
 
