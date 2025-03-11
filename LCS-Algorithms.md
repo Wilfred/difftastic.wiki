@@ -2,6 +2,8 @@ Finding a minimal set of changes between two files is a
 well-researched problem, often described as finding the 'longest
 common subsequence' (LCS) or 'shortest edit script'.
 
+See also discussion here: https://github.com/mitsuhiko/similar/issues/44#issuecomment-1412178765
+
 ### Wu Diff Algorithm (1990)
 
 Wu, Sun, Udi Manber, Eugene Wimberly Myers and Webb Miller. "An
