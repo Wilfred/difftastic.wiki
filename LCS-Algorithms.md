@@ -25,6 +25,8 @@ variations." Algorithmica 1 (1986): 251-266.
 This algorithm is widely implemented, including in the `diff`
 crate. There's a [great introduction here](https://blog.jcoglan.com/2017/02/12/the-myers-diff-algorithm-part-1/).
 
+GNU diff has a bunch of heuristics to avoid pathological cases that can occur in a simple implementation. The [imara-diff](https://github.com/pascalkuthe/imara-diff) crate implements these in Rust.
+
 Google's `go-cmp` also has an [interesting
 variant](https://github.com/google/go-cmp/blob/9b12f366a942ebc7254abc7f32ca05068b455fb7/cmp/internal/diff/diff.go#L138)
 that optimises for performance over minimal diffs.
