@@ -16,7 +16,7 @@ $ diff --color=always -u sample_files/css_before.css sample_files/css_after.css
 
 ### Patience Diff
 
-Myer's diff has a problem with sliders:
+Myers diff has a problem with sliders:
 
 ```diff
  if (!$smtp_server) {
@@ -104,12 +104,6 @@ $ diff -y --color=always sample_files/css_before.css sample_files/css_after.css
 
 [prettydiff](https://github.com/romankoblov/prettydiff) does really
 well out of the box with the sample files here. It implements LCS on words.
-
-### wu-diff
-
-[wu-diff](https://crates.io/crates/wu-diff) doesn't have much
-documentation, but it gives the same results as other LCS
-implementations in Rust.
 
 ### delta
 
