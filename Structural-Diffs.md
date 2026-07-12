@@ -54,4 +54,11 @@ PLDI 2021: https://dl.acm.org/doi/10.1145/3453483.3454052
 
 ### GumTree
 
-Builds a tree structure and diffs it for several programming languages: https://github.com/GumTreeDiff/gumtree
+Builds a tree structure and diffs it for several programming languages: https://github.com/GumTreeDiff/gumtree. Focuses on unordered tree diffing.
+
+### SQLGlot: AST Diff
+
+Implements full tree diffing and even defines a nice library API for consuming it.
+
+https://github.com/tobymao/sqlglot#ast-diff
+https://github.com/tobymao/sqlglot/blob/main/posts/sql_diff.md
